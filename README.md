@@ -55,3 +55,4 @@ El motor aplica pesos por puesto (ARQ, DFC, LD/LI, MC, MCO, EI/ED, DC), penaliza
 ## Disclaimer
 
 Proyecto independiente, sin afiliación ni respaldo de ninguna liga, club, federación o jugador. Los ratings son de elaboración propia y no derivan de FIFA, EA Sports ni ningún dataset licenciado.
+# 38-0
